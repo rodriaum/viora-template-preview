@@ -58,7 +58,7 @@ export default function SiteHeader({
         <div className="flex items-center gap-2">
 {showComponentSidebar ? (
             <SidebarTrigger
-              className="size-9 md:hidden"
+              className="size-9 max-md:inline-flex md:!hidden"
               aria-label="Open component navigation"
             >
               <Menu className="size-5" />
