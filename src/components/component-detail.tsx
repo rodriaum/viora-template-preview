@@ -1941,7 +1941,7 @@ export default function ComponentDetail({
                       </AlertDescription>
                     </Alert>
                   ) : null}
-                  <p className="max-w-2xl text-sm leading-6 text-muted-foreground sm:text-base">
+                  <p className="max-w-2xl text-[16px] leading-6 text-muted-foreground">
                     {description}
                   </p>
                 </div>
