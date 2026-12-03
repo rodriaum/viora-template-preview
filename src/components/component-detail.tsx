@@ -1893,7 +1893,7 @@ export default function ComponentDetail({
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <SidebarProvider className="min-h-screen flex-col items-stretch">
+      <SidebarProvider className="component-detail-sidebar-provider min-h-screen flex-col items-stretch">
         <SiteHeader
           basePath={basePath}
           onNavigate={onNavigate}
