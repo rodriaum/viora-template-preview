@@ -158,9 +158,7 @@ export default function SiteHeader({
         </nav>
 
         <div className="flex items-center gap-2">
-          <span className={showComponentSidebar ? "inline-flex" : "hidden sm:inline-flex"}>
-            <ThemeToggle />
-          </span>
+          <ThemeToggle />
           <Button
             variant="outline"
             size="sm"
