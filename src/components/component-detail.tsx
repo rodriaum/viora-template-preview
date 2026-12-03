@@ -1826,16 +1826,12 @@ function ComponentSidebarNavigation({
           </SidebarGroupLabel>
           <Badge variant="secondary">{components.length}</Badge>
         </div>
-        <div className="relative">
-          <Search className="absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
-          <SidebarInput
-            value={componentQuery}
-            onChange={(event) => onComponentQueryChange(event.target.value)}
-            placeholder="Search components"
-            aria-label="Search components"
-            className="pl-9"
-          />
-        </div>
+        <SidebarInput
+          value={componentQuery}
+          onChange={(event) => onComponentQueryChange(event.target.value)}
+          placeholder="Search components"
+          aria-label="Search components"
+        />
       </SidebarHeader>
 
       <SidebarContent>
