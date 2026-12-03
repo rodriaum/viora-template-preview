@@ -1,7 +1,5 @@
 import * as React from "react"
 
-import { Search } from "lucide-react"
-
 import {
   Accordion,
   AccordionContent,
@@ -1726,7 +1724,7 @@ function ComponentPreview({
         <Toggle
           pressed={checked}
           onPressedChange={setChecked}
-          variant={checked ? "primary" : "outline"}
+          variant={checked ? "default" : "outline"}
         >
           <Check className="mr-2" />
           {checked ? "Saved" : "Save"}
