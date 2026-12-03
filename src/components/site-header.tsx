@@ -80,7 +80,6 @@ export default function SiteHeader({
               <SheetContent side="left" className="w-[min(20rem,85vw)]">
                 <SheetHeader className="border-b text-left">
                   <SheetTitle className="flex items-center gap-2">
-                    <Layers3 className="size-4" />
                     <span>Viora</span>
                     <span className="font-normal text-muted-foreground">/ UI</span>
                   </SheetTitle>
@@ -134,7 +133,6 @@ export default function SiteHeader({
             className="flex items-center gap-2 font-semibold tracking-tight"
           >
             <span className="grid size-7 place-items-center">
-              <Layers3 className="size-4" />
             </span>
             <span>Viora</span>
             <span className="font-normal text-muted-foreground">/ UI</span>
