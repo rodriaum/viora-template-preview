@@ -20,11 +20,11 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@/components/ui/accordion"
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
-import { AspectRatio } from "@/components/ui/aspect-ratio"
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import { Badge } from "@/components/ui/badge"
+} from "@viora-studio/ui-react"
+import { Alert, AlertDescription, AlertTitle } from "@viora-studio/ui-react"
+import { AspectRatio } from "@viora-studio/ui-react"
+import { Avatar, AvatarFallback, AvatarImage } from "@viora-studio/ui-react"
+import { Badge } from "@viora-studio/ui-react"
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -32,36 +32,36 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb"
-import { Button } from "@/components/ui/button"
-import { ButtonGroup } from "@/components/ui/button-group"
-import { Calendar } from "@/components/ui/calendar"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Checkbox } from "@/components/ui/checkbox"
+} from "@viora-studio/ui-react"
+import { Button } from "@viora-studio/ui-react"
+import { ButtonGroup } from "@viora-studio/ui-react"
+import { Calendar } from "@viora-studio/ui-react"
+import { Card, CardContent, CardHeader, CardTitle } from "@viora-studio/ui-react"
+import { Checkbox } from "@viora-studio/ui-react"
 import {
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
-} from "@/components/ui/collapsible"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
+} from "@viora-studio/ui-react"
+import { Input } from "@viora-studio/ui-react"
+import { Label } from "@viora-studio/ui-react"
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@/components/ui/popover"
-import { Progress } from "@/components/ui/progress"
-import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
+} from "@viora-studio/ui-react"
+import { Progress } from "@viora-studio/ui-react"
+import { RadioGroup, RadioGroupItem } from "@viora-studio/ui-react"
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select"
-import { Separator } from "@/components/ui/separator"
-import { Slider } from "@/components/ui/slider"
-import { Switch } from "@/components/ui/switch"
+} from "@viora-studio/ui-react"
+import { Separator } from "@viora-studio/ui-react"
+import { Slider } from "@viora-studio/ui-react"
+import { Switch } from "@viora-studio/ui-react"
 import {
   Table,
   TableBody,
@@ -69,15 +69,15 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@/components/ui/table"
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { Textarea } from "@/components/ui/textarea"
+} from "@viora-studio/ui-react"
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@viora-studio/ui-react"
+import { Textarea } from "@viora-studio/ui-react"
 import {
   Tooltip,
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@/components/ui/tooltip"
+} from "@viora-studio/ui-react"
 
 function DemoCard({
   title,

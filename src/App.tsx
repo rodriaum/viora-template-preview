@@ -1,8 +1,6 @@
 import * as React from "react"
 
-import { Button } from "@/components/ui/button"
-import { Spinner } from "@/components/ui/spinner"
-import { Separator } from "@/components/ui/separator"
+import { Button, Separator, Spinner } from "@viora-studio/ui-react"
 import SiteFooter from "@/components/site-footer"
 import SiteHeader from "@/components/site-header"
 

@@ -1,15 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { cn } from "cn"
-import { Input } from "@/components/ui/input"
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select"
+import { cn, Input, Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@viora-studio/ui-react"
 
 export type PhoneCountry = {
   code: string

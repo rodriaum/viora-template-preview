@@ -7,19 +7,19 @@ import {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@/components/ui/accordion"
+} from "@viora-studio/ui-react"
 import {
   Alert,
   AlertDescription,
   AlertTitle,
-} from "@/components/ui/alert"
-import { AspectRatio } from "@/components/ui/aspect-ratio"
+} from "@viora-studio/ui-react"
+import { AspectRatio } from "@viora-studio/ui-react"
 import {
   Avatar,
   AvatarFallback,
   AvatarImage,
-} from "@/components/ui/avatar"
-import { Badge } from "@/components/ui/badge"
+} from "@viora-studio/ui-react"
+import { Badge } from "@viora-studio/ui-react"
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -27,8 +27,8 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb"
-import { Button } from "@/components/ui/button"
+} from "@viora-studio/ui-react"
+import { Button } from "@viora-studio/ui-react"
 import SiteFooter from "@/components/site-footer"
 import SiteHeader from "@/components/site-header"
 import {
@@ -46,7 +46,7 @@ import {
   SidebarProvider,
   useSidebar,
 } from "@/components/ui/sidebar"
-import { Calendar } from "@/components/ui/calendar"
+import { Calendar } from "@viora-studio/ui-react"
 import { DateTimePicker } from "@/components/ui/date-time-picker"
 import { PhoneInput } from "@/components/ui/phone-input"
 import {
@@ -55,30 +55,30 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card"
-import { Checkbox } from "@/components/ui/checkbox"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
+} from "@viora-studio/ui-react"
+import { Checkbox } from "@viora-studio/ui-react"
+import { Input } from "@viora-studio/ui-react"
+import { Label } from "@viora-studio/ui-react"
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@/components/ui/popover"
-import { Progress } from "@/components/ui/progress"
+} from "@viora-studio/ui-react"
+import { Progress } from "@viora-studio/ui-react"
 import {
   RadioGroup,
   RadioGroupItem,
-} from "@/components/ui/radio-group"
+} from "@viora-studio/ui-react"
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select"
-import { Separator } from "@/components/ui/separator"
-import { Slider } from "@/components/ui/slider"
-import { Switch } from "@/components/ui/switch"
+} from "@viora-studio/ui-react"
+import { Separator } from "@viora-studio/ui-react"
+import { Slider } from "@viora-studio/ui-react"
+import { Switch } from "@viora-studio/ui-react"
 import {
   Table,
   TableBody,
@@ -86,20 +86,20 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@/components/ui/table"
+} from "@viora-studio/ui-react"
 import {
   Tabs,
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "@/components/ui/tabs"
-import { Textarea } from "@/components/ui/textarea"
+} from "@viora-studio/ui-react"
+import { Textarea } from "@viora-studio/ui-react"
 import {
   Tooltip,
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@/components/ui/tooltip"
+} from "@viora-studio/ui-react"
 
 
 import {
@@ -112,32 +112,32 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
   AlertDialogTrigger,
-} from "@/components/ui/alert-dialog"
+} from "@viora-studio/ui-react"
 import {
   Attachment,
   AttachmentContent,
   AttachmentDescription,
   AttachmentMedia,
   AttachmentTitle,
-} from "@/components/ui/attachment"
+} from "@viora-studio/ui-react"
 import {
   Bubble,
   BubbleContent,
   BubbleGroup,
-} from "@/components/ui/bubble"
-import { ButtonGroup } from "@/components/ui/button-group"
+} from "@viora-studio/ui-react"
+import { ButtonGroup } from "@viora-studio/ui-react"
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/components/ui/carousel"
+} from "@viora-studio/ui-react"
 import {
   ChartContainer,
   ChartTooltip,
   ChartTooltipContent,
-} from "@/components/ui/chart"
+} from "@viora-studio/ui-react"
 import {
   Area,
   AreaChart,
@@ -158,14 +158,14 @@ import {
   CodeBlockCopyButton,
   CodeBlockHeader,
   CodeBlockTitle,
-} from "@/components/ui/code-block"
+} from "@viora-studio/ui-react"
 import {
   Combobox,
   ComboboxContent,
   ComboboxInput,
   ComboboxItem,
   ComboboxList,
-} from "@/components/ui/combobox"
+} from "@viora-studio/ui-react"
 import {
   Command,
   CommandEmpty,
@@ -173,14 +173,14 @@ import {
   CommandInput,
   CommandItem,
   CommandList,
-} from "@/components/ui/command"
+} from "@viora-studio/ui-react"
 import {
   ContextMenu,
   ContextMenuContent,
   ContextMenuItem,
   ContextMenuSeparator,
   ContextMenuTrigger,
-} from "@/components/ui/context-menu"
+} from "@viora-studio/ui-react"
 import {
   Dialog,
   DialogContent,
@@ -189,7 +189,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@/components/ui/dialog"
+} from "@viora-studio/ui-react"
 import {
   Drawer,
   DrawerContent,
@@ -198,7 +198,7 @@ import {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "@/components/ui/drawer"
+} from "@viora-studio/ui-react"
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -206,12 +206,12 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
+} from "@viora-studio/ui-react"
 import {
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
-} from "@/components/ui/collapsible"
+} from "@viora-studio/ui-react"
 import {
   Empty,
   EmptyContent,
@@ -219,44 +219,44 @@ import {
   EmptyHeader,
   EmptyMedia,
   EmptyTitle,
-} from "@/components/ui/empty"
+} from "@viora-studio/ui-react"
 import {
   Field,
   FieldDescription,
   FieldLabel,
   FieldLegend,
   FieldSet,
-} from "@/components/ui/field"
+} from "@viora-studio/ui-react"
 import {
   HoverCard,
   HoverCardContent,
   HoverCardTrigger,
-} from "@/components/ui/hover-card"
+} from "@viora-studio/ui-react"
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
-} from "@/components/ui/input-group"
+} from "@viora-studio/ui-react"
 import {
   InputOTP,
   InputOTPGroup,
   InputOTPSlot,
-} from "@/components/ui/input-otp"
+} from "@viora-studio/ui-react"
 import {
   Item,
   ItemContent,
   ItemDescription,
   ItemMedia,
   ItemTitle,
-} from "@/components/ui/item"
+} from "@viora-studio/ui-react"
 import {
   Kbd,
   KbdGroup,
-} from "@/components/ui/kbd"
+} from "@viora-studio/ui-react"
 import {
   Marker,
   MarkerContent,
-} from "@/components/ui/marker"
+} from "@viora-studio/ui-react"
 import {
   Menubar,
   MenubarContent,
@@ -264,25 +264,25 @@ import {
   MenubarMenu,
   MenubarSeparator,
   MenubarTrigger,
-} from "@/components/ui/menubar"
+} from "@viora-studio/ui-react"
 import {
   Message,
   MessageAvatar,
   MessageContent,
   MessageGroup,
   MessageHeader,
-} from "@/components/ui/message"
+} from "@viora-studio/ui-react"
 import {
   MessageScroller,
   MessageScrollerContent,
   MessageScrollerItem,
   MessageScrollerProvider,
   MessageScrollerViewport,
-} from "@/components/ui/message-scroller"
+} from "@viora-studio/ui-react"
 import {
   NativeSelect,
   NativeSelectOption,
-} from "@/components/ui/native-select"
+} from "@viora-studio/ui-react"
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -290,7 +290,7 @@ import {
   NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
-} from "@/components/ui/navigation-menu"
+} from "@viora-studio/ui-react"
 import {
   Pagination,
   PaginationContent,
@@ -299,16 +299,16 @@ import {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "@/components/ui/pagination"
+} from "@viora-studio/ui-react"
 import {
   Questionnaire,
-} from "@/components/ui/questionnaire"
+} from "@viora-studio/ui-react"
 import {
   ResizableHandle,
   ResizablePanel,
   ResizablePanelGroup,
-} from "@/components/ui/resizable"
-import { ScrollArea } from "@/components/ui/scroll-area"
+} from "@viora-studio/ui-react"
+import { ScrollArea } from "@viora-studio/ui-react"
 import {
   Sheet,
   SheetContent,
@@ -316,18 +316,18 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@/components/ui/sheet"
-import { Skeleton } from "@/components/ui/skeleton"
-import { Spinner } from "@/components/ui/spinner"
+} from "@viora-studio/ui-react"
+import { Skeleton } from "@viora-studio/ui-react"
+import { Spinner } from "@viora-studio/ui-react"
 import {
   toast,
   Toaster,
-} from "@/components/ui/toast"
-import { Toggle } from "@/components/ui/toggle"
+} from "@viora-studio/ui-react"
+import { Toggle } from "@viora-studio/ui-react"
 import {
   ToggleGroup,
   ToggleGroupItem,
-} from "@/components/ui/toggle-group"
+} from "@viora-studio/ui-react"
 import {
   Trace,
   TraceCollapsible,
@@ -336,7 +336,7 @@ import {
   TraceDescription,
   TraceLine,
   TraceTitle,
-} from "@/components/ui/trace"
+} from "@viora-studio/ui-react"
 import {
   Check,
   ChevronDown,
