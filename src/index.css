@@ -114,3 +114,14 @@ body:has(.component-detail-sidebar-provider) [data-slot="sidebar"][data-mobile="
 body {
   font-family: "Inter Variable", sans-serif;
 }
+
+/* The header menu is mobile-only on both the home and component pages. */
+.site-header-mobile-menu {
+  display: inline-flex !important;
+}
+
+@media (min-width: 48rem) {
+  .site-header-mobile-menu {
+    display: none !important;
+  }
+}
