@@ -1,6 +1,14 @@
 import * as React from "react"
 
-import { Button, Separator, Spinner } from "@viora-studio/ui-react"
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+  Button,
+  Separator,
+  Spinner,
+} from "@viora-studio/ui-react"
 import {
   CodeBlock,
   CodeBlockActions,
@@ -107,65 +115,74 @@ function Installation() {
   const componentImport = 'import { Button } from "@viora-studio/ui-react"'
 
   return (
-    <section id="installation" className="scroll-mt-20 space-y-5">
-      <div className="space-y-2">
-        <h2 className="text-lg font-semibold tracking-tight">Installation</h2>
-        <p className="text-sm text-muted-foreground">
-          Install Viora UI in your React project using your preferred package manager.
-        </p>
-      </div>
+    <section id="installation" className="scroll-mt-20">
+      <Accordion className="w-full">
+        <AccordionItem value="installation">
+          <AccordionTrigger>
+            <div className="space-y-1">
+              <h2 className="text-base font-semibold tracking-tight">
+                Installation
+              </h2>
+              <p className="text-sm font-normal text-muted-foreground">
+                Install Viora UI in your React project using your preferred package manager.
+              </p>
+            </div>
+          </AccordionTrigger>
+          <AccordionContent className="space-y-5">
+            <div className="grid gap-3 sm:grid-cols-3">
+              {packageManagers.map(({ name, command }) => (
+                <CodeBlock key={name} size="sm" className="min-w-0">
+                  <CodeBlockHeader>
+                    <CodeBlockTitle>{name}</CodeBlockTitle>
+                    <CodeBlockActions>
+                      <CodeBlockCopyButton value={command} />
+                    </CodeBlockActions>
+                  </CodeBlockHeader>
+                  <CodeBlockContent>{command}</CodeBlockContent>
+                </CodeBlock>
+              ))}
+            </div>
 
-      <div className="grid gap-3 sm:grid-cols-3">
-        {packageManagers.map(({ name, command }) => (
-          <CodeBlock key={name} size="sm" className="min-w-0">
-            <CodeBlockHeader>
-              <CodeBlockTitle>{name}</CodeBlockTitle>
-              <CodeBlockActions>
-                <CodeBlockCopyButton value={command} />
-              </CodeBlockActions>
-            </CodeBlockHeader>
-            <CodeBlockContent>{command}</CodeBlockContent>
-          </CodeBlock>
-        ))}
-      </div>
+            <div className="grid gap-3 md:grid-cols-2">
+              <div className="min-w-0 space-y-3">
+                <div className="space-y-1">
+                  <h3 className="text-sm font-medium">Import the stylesheet</h3>
+                  <p className="text-xs text-muted-foreground">
+                    Add the stylesheet once in your application entry point or root layout.
+                  </p>
+                </div>
+                <CodeBlock size="sm">
+                  <CodeBlockHeader>
+                    <CodeBlockTitle>styles.css</CodeBlockTitle>
+                    <CodeBlockActions>
+                      <CodeBlockCopyButton value={stylesheetImport} />
+                    </CodeBlockActions>
+                  </CodeBlockHeader>
+                  <CodeBlockContent>{stylesheetImport}</CodeBlockContent>
+                </CodeBlock>
+              </div>
 
-      <div className="grid gap-3 md:grid-cols-2">
-        <div className="min-w-0 space-y-3">
-          <div className="space-y-1">
-            <h3 className="text-sm font-medium">Import the stylesheet</h3>
-            <p className="text-xs text-muted-foreground">
-              Add the stylesheet once in your application entry point or root layout.
-            </p>
-          </div>
-          <CodeBlock size="sm">
-            <CodeBlockHeader>
-              <CodeBlockTitle>styles.css</CodeBlockTitle>
-              <CodeBlockActions>
-                <CodeBlockCopyButton value={stylesheetImport} />
-              </CodeBlockActions>
-            </CodeBlockHeader>
-            <CodeBlockContent>{stylesheetImport}</CodeBlockContent>
-          </CodeBlock>
-        </div>
-
-        <div className="min-w-0 space-y-3">
-          <div className="space-y-1">
-            <h3 className="text-sm font-medium">Import components</h3>
-            <p className="text-xs text-muted-foreground">
-              Import the components you need directly from the package.
-            </p>
-          </div>
-          <CodeBlock size="sm">
-            <CodeBlockHeader>
-              <CodeBlockTitle>Button.tsx</CodeBlockTitle>
-              <CodeBlockActions>
-                <CodeBlockCopyButton value={componentImport} />
-              </CodeBlockActions>
-            </CodeBlockHeader>
-            <CodeBlockContent>{componentImport}</CodeBlockContent>
-          </CodeBlock>
-        </div>
-      </div>
+              <div className="min-w-0 space-y-3">
+                <div className="space-y-1">
+                  <h3 className="text-sm font-medium">Import components</h3>
+                  <p className="text-xs text-muted-foreground">
+                    Import the components you need directly from the package.
+                  </p>
+                </div>
+                <CodeBlock size="sm">
+                  <CodeBlockHeader>
+                    <CodeBlockTitle>Button.tsx</CodeBlockTitle>
+                    <CodeBlockActions>
+                      <CodeBlockCopyButton value={componentImport} />
+                    </CodeBlockActions>
+                  </CodeBlockHeader>
+                  <CodeBlockContent>{componentImport}</CodeBlockContent>
+                </CodeBlock>
+              </div>
+            </div>
+          </AccordionContent>
+        </AccordionItem>
+      </Accordion>
     </section>
   )
 }
