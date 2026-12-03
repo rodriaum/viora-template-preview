@@ -88,6 +88,62 @@ const components = componentDefinitions.map(([name, category, beta]) => ({
 const categoryCount = new Set(components.map(({ category }) => category)).size
 
 
+function Installation() {
+  const packageManagers = [
+    { name: "npm", command: "npm install @viora-studio/ui-react" },
+    { name: "pnpm", command: "pnpm add @viora-studio/ui-react" },
+    { name: "yarn", command: "yarn add @viora-studio/ui-react" },
+  ]
+
+  return (
+    <section id="installation" className="scroll-mt-20 space-y-5">
+      <div className="space-y-2">
+        <h2 className="text-lg font-semibold tracking-tight">Installation</h2>
+        <p className="text-sm text-muted-foreground">
+          Install Viora UI in your React project using your preferred package manager.
+        </p>
+      </div>
+
+      <div className="grid gap-3 sm:grid-cols-3">
+        {packageManagers.map(({ name, command }) => (
+          <div key={name} className="min-w-0 space-y-3 rounded-xl border bg-card p-4">
+            <h3 className="text-sm font-medium">{name}</h3>
+            <pre className="overflow-x-auto rounded-lg bg-muted px-3 py-3 text-xs leading-5">
+              <code>{command}</code>
+            </pre>
+          </div>
+        ))}
+      </div>
+
+      <div className="grid gap-3 md:grid-cols-2">
+        <div className="min-w-0 space-y-3 rounded-xl border bg-card p-4">
+          <div className="space-y-1">
+            <h3 className="text-sm font-medium">Import the stylesheet</h3>
+            <p className="text-xs text-muted-foreground">
+              Add the stylesheet once in your application entry point or root layout.
+            </p>
+          </div>
+          <pre className="overflow-x-auto rounded-lg bg-muted px-3 py-3 text-xs leading-5">
+            <code>{'import "@viora-studio/ui-react/styles.css"'}</code>
+          </pre>
+        </div>
+
+        <div className="min-w-0 space-y-3 rounded-xl border bg-card p-4">
+          <div className="space-y-1">
+            <h3 className="text-sm font-medium">Import components</h3>
+            <p className="text-xs text-muted-foreground">
+              Import the components you need directly from the package.
+            </p>
+          </div>
+          <pre className="overflow-x-auto rounded-lg bg-muted px-3 py-3 text-xs leading-5">
+            <code>{'import { Button } from "@viora-studio/ui-react"'}</code>
+          </pre>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function PageLoading() {
   return (
     <div className="grid min-h-[60vh] place-items-center bg-background">
@@ -248,6 +304,8 @@ function App() {
             </div>
           </div>
         </section>
+
+        <Installation />
 
         <DeferredPlayground />
 
