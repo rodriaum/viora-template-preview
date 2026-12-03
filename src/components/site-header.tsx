@@ -1,7 +1,6 @@
 import { Code2, Layers3, Menu, Moon, Sun } from "lucide-react"
 
-import { Button, Sheet, SheetClose, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@viora-studio/ui-react"
-import { useTheme } from "@/components/theme-provider"
+import { Button, Sheet, SheetClose, SheetContent, SheetHeader, SheetTitle, SheetTrigger, useTheme } from "@viora-studio/ui-react"
 import { SidebarTrigger } from "@/components/ui/sidebar"
 
 type SiteHeaderProps = {
