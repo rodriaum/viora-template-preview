@@ -45,7 +45,7 @@ import {
   SidebarMenuItem,
   SidebarProvider,
   useSidebar,
-} from "@/components/ui/sidebar"
+} from "@viora-studio/ui-react"
 import { Calendar } from "@viora-studio/ui-react"
 import { DateTimePicker } from "@/components/ui/date-time-picker"
 import { PhoneInput } from "@/components/ui/phone-input"
