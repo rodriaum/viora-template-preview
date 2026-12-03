@@ -1,6 +1,14 @@
 import * as React from "react"
 
 import { Button, Separator, Spinner } from "@viora-studio/ui-react"
+import {
+  CodeBlock,
+  CodeBlockActions,
+  CodeBlockContent,
+  CodeBlockCopyButton,
+  CodeBlockHeader,
+  CodeBlockTitle,
+} from "@viora-studio/ui-react"
 import SiteFooter from "@/components/site-footer"
 import SiteHeader from "@/components/site-header"
 
@@ -95,6 +103,9 @@ function Installation() {
     { name: "yarn", command: "yarn add @viora-studio/ui-react" },
   ]
 
+  const stylesheetImport = 'import "@viora-studio/ui-react/styles.css"'
+  const componentImport = 'import { Button } from "@viora-studio/ui-react"'
+
   return (
     <section id="installation" className="scroll-mt-20 space-y-5">
       <div className="space-y-2">
@@ -106,38 +117,53 @@ function Installation() {
 
       <div className="grid gap-3 sm:grid-cols-3">
         {packageManagers.map(({ name, command }) => (
-          <div key={name} className="min-w-0 space-y-3 rounded-xl border bg-card p-4">
-            <h3 className="text-sm font-medium">{name}</h3>
-            <pre className="overflow-x-auto rounded-lg bg-muted px-3 py-3 text-xs leading-5">
-              <code>{command}</code>
-            </pre>
-          </div>
+          <CodeBlock key={name} size="sm" className="min-w-0">
+            <CodeBlockHeader>
+              <CodeBlockTitle>{name}</CodeBlockTitle>
+              <CodeBlockActions>
+                <CodeBlockCopyButton value={command} />
+              </CodeBlockActions>
+            </CodeBlockHeader>
+            <CodeBlockContent>{command}</CodeBlockContent>
+          </CodeBlock>
         ))}
       </div>
 
       <div className="grid gap-3 md:grid-cols-2">
-        <div className="min-w-0 space-y-3 rounded-xl border bg-card p-4">
+        <div className="min-w-0 space-y-3">
           <div className="space-y-1">
             <h3 className="text-sm font-medium">Import the stylesheet</h3>
             <p className="text-xs text-muted-foreground">
               Add the stylesheet once in your application entry point or root layout.
             </p>
           </div>
-          <pre className="overflow-x-auto rounded-lg bg-muted px-3 py-3 text-xs leading-5">
-            <code>{'import "@viora-studio/ui-react/styles.css"'}</code>
-          </pre>
+          <CodeBlock size="sm">
+            <CodeBlockHeader>
+              <CodeBlockTitle>styles.css</CodeBlockTitle>
+              <CodeBlockActions>
+                <CodeBlockCopyButton value={stylesheetImport} />
+              </CodeBlockActions>
+            </CodeBlockHeader>
+            <CodeBlockContent>{stylesheetImport}</CodeBlockContent>
+          </CodeBlock>
         </div>
 
-        <div className="min-w-0 space-y-3 rounded-xl border bg-card p-4">
+        <div className="min-w-0 space-y-3">
           <div className="space-y-1">
             <h3 className="text-sm font-medium">Import components</h3>
             <p className="text-xs text-muted-foreground">
               Import the components you need directly from the package.
             </p>
           </div>
-          <pre className="overflow-x-auto rounded-lg bg-muted px-3 py-3 text-xs leading-5">
-            <code>{'import { Button } from "@viora-studio/ui-react"'}</code>
-          </pre>
+          <CodeBlock size="sm">
+            <CodeBlockHeader>
+              <CodeBlockTitle>Button.tsx</CodeBlockTitle>
+              <CodeBlockActions>
+                <CodeBlockCopyButton value={componentImport} />
+              </CodeBlockActions>
+            </CodeBlockHeader>
+            <CodeBlockContent>{componentImport}</CodeBlockContent>
+          </CodeBlock>
         </div>
       </div>
     </section>
