@@ -177,7 +177,7 @@ export default function SiteHeader({
             }
           >
             <Code2 className="mr-2 size-4" />
-            <span className="hidden sm:inline">Source</span>
+            <span>Source</span>
           </Button>
         </div>
       </div>
