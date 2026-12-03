@@ -1,4 +1,4 @@
-import { Code2, Layers3, Menu, Moon, Sun } from "lucide-react"
+import { Code2, Menu, Moon, Sun } from "lucide-react"
 
 import { Button, Sheet, SheetClose, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SidebarTrigger, useTheme } from "@viora-studio/ui-react"
 
