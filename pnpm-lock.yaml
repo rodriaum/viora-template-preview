@@ -15,8 +15,8 @@ importers:
         specifier: ^4
         version: 4.3.4(vite@8.3.5(@types/node@24.19.2)(jiti@2.7.0))
       '@viora-studio/ui-react':
-        specifier: ^0.1.1
-        version: 0.1.1(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.2
+        version: 0.1.2(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
       lucide-react:
         specifier: ^1.67.0
         version: 1.67.0(@types/react@19.3.0)(react@19.3.1)
@@ -935,8 +935,8 @@ packages:
   '@ungap/structured-clone@1.4.0':
     resolution: {integrity: sha512-1mEZtMKPM09vDmQt5y7YvmN2+DFTP7Tg0EWXdic8/C6VRnpb33e4ghisCIE3WZjsE2N8mf+QV1Zqh7ZFYLWInQ==}
 
-  '@viora-studio/ui-react@0.1.1':
-    resolution: {integrity: sha512-swA8aYxMJp53IhDuY3WPgJZsHe4aZ9ftVCmb5UBu5goBC3oHUZUK6xlW2BzoUYLQ4r6++HHjulX95zqO2xl6Ww==}
+  '@viora-studio/ui-react@0.1.2':
+    resolution: {integrity: sha512-iwu0O2Aky33ql2+ZQInNtZyQK5Idte+jt+sTsFJmWpjg0Wq9vFmjfvRpO7COpOEa9vUPr/Jgm6v04gIhAKt8UQ==}
     peerDependencies:
       react: '>=18.2.0'
       react-dom: '>=18.2.0'
@@ -3331,7 +3331,7 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@viora-studio/ui-react@0.1.1(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
+  '@viora-studio/ui-react@0.1.2(@date-fns/tz@1.5.0)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
     dependencies:
       '@base-ui/react': 1.9.0(@date-fns/tz@1.5.0)(@types/react@19.3.0)(date-fns@4.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fontsource-variable/inter': 5.3.0

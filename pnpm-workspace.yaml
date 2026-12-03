@@ -5,4 +5,4 @@ allowBuilds:
   msw: false
 
 minimumReleaseAgeExclude:
-  - '@viora-studio/ui-react@0.1.1'
+  - '@viora-studio/ui-react@0.1.1 || 0.1.2'
