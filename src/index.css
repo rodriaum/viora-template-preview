@@ -196,8 +196,3 @@ body:has(.component-detail-sidebar-provider) [data-slot="sidebar"][data-mobile="
   top: 3.5rem !important;
   height: calc(100svh - 3.5rem) !important;
 }
-
-/* Apply the shared font to all website content, outside Tailwind's base layer. */
-body {
-  font-family: "Inter Variable", sans-serif;
-}
