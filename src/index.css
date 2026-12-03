@@ -188,3 +188,10 @@
     animation-duration: 1ms;
   }
 }
+
+/* Keep the component navigation below the fixed site header. */
+.component-detail-sidebar-provider [data-slot="sidebar-container"],
+body:has(.component-detail-sidebar-provider) [data-slot="sidebar"][data-mobile="true"] {
+  top: 3.5rem !important;
+  height: calc(100svh - 3.5rem) !important;
+}
