@@ -1,21 +1,33 @@
-# Viora UI Component Preview
+# Viora Studio UI
 
-A minimal showcase of the UI components used across Viora templates. Built on [shadcn/ui](https://ui.shadcn.com/) with custom styling and component enhancements.
+A live preview environment for the UI component libraries maintained by Viora Studio. It showcases the shared design language across React Web and React Native.
 
 [**Preview Website**](https://viora-studio.github.io/template-preview/)
 
-## Available templates
+## UI libraries
 
-The same design system is available:
+Viora Studio maintains two separate component libraries, each designed for its own platform.
 
-| Template | Framework |
-| --- | --- |
-| [Vite Template](https://github.com/viora-studio/vite-template) | React + Vite |
-| [Next.js Template](https://github.com/viora-studio/nextjs-template) | React + Next.js |
-| [Nuxt.js Template](https://github.com/viora-studio/nuxtjs-template) | Vue + Nuxt.js |
-| [React Native Template](https://github.com/viora-studio/react-native-uniwind-template) | React Native + Uniwind |
+| Library | Platform | Technologies |
+| --- | --- | --- |
+| [`@viora-studio/ui-react`](https://github.com/viora-studio/ui-react) | React Web | React, Next.js and Vite |
+| [`@viora-studio/ui-react-native`](https://github.com/viora-studio/ui-react-native) | React Native | React Native, Expo and Uniwind |
 
-Both templates share the same visual language and component approach, adapted to their respective frameworks.
+### React Web
+
+[`@viora-studio/ui-react`](https://github.com/viora-studio/ui-react) provides reusable UI components for React web applications. It is framework-independent and can be used with frameworks and build tools such as Next.js and Vite.
+
+### React Native
+
+[`@viora-studio/ui-react-native`](https://github.com/viora-studio/ui-react-native) provides reusable components for native applications built with React Native. It is designed to work with Expo and Uniwind without depending on Expo Router.
+
+## Project structure
+
+The libraries share the same design principles while keeping their implementations platform-specific:
+
+- **React Web** components are maintained in `ui-react`.
+- **React Native** components are maintained in `ui-react-native`.
+- This repository provides the preview environment for showcasing the components.
 
 ## Run locally
 
