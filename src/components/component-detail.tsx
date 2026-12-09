@@ -48,6 +48,17 @@ import { Calendar } from "@viora-studio/ui-react"
 import { DateTimePicker } from "@/components/ui/date-time-picker"
 import { PhoneInput } from "@/components/ui/phone-input"
 import {
+  Editable,
+  EditableArea,
+  EditableCancelTrigger,
+  EditableControl,
+  EditableEditTrigger,
+  EditableInput,
+  EditablePreview,
+  EditableSubmitTrigger,
+} from "@/components/ui/editable"
+import { TagsInput, TagsInputContext, TagsInputItem } from "@/components/ui/tags-input"
+import {
   Card,
   CardContent,
   CardDescription,
@@ -342,10 +353,12 @@ import {
   Copy,
   FileText,
   Plus,
+  Pencil,
   Search as SearchIcon,
   Settings,
   Share2,
   Trash2,
+  X,
 } from "lucide-react"
 
 export type ComponentInfo = {
@@ -392,6 +405,10 @@ const componentDescriptions: Record<string, string> = {
     "Let users select a date and a time in one place. The combined picker is useful for appointments, bookings, and scheduling.",
   "phone-input":
     "Collect an international phone number with a country selector, dialling code, and country-specific format validation.",
+  editable:
+    "Edit text directly in place. Save with Enter or the check button, and discard changes with Escape or the cancel button.",
+  "tags-input":
+    "Collect multiple values as tags. Add tags with Enter or a comma, paste a comma-separated list, and remove individual tags or clear the field.",
   card:
     "Group related information and actions into a self-contained surface. Cards help users scan dashboards, settings, and collections of content.",
   separator:
@@ -476,6 +493,8 @@ function ComponentPreview({
   const [detailsOpen, setDetailsOpen] = React.useState(true)
   const [selectedDateTime, setSelectedDateTime] = React.useState<Date | undefined>(new Date(2026, 10, 25, 14, 30))
   const [phoneNumber, setPhoneNumber] = React.useState("")
+  const [projectName, setProjectName] = React.useState("Viora design system")
+  const [projectTags, setProjectTags] = React.useState(["React", "Base UI", "Viora"])
 
   const chartConfig = {
     visitors: {
@@ -734,6 +753,40 @@ function ComponentPreview({
           <p className="text-center text-xs text-muted-foreground">
             Phone number: {phoneNumber || "No phone number entered"}
           </p>
+        </div>
+      )
+
+    case "editable":
+      return (
+        <div className="w-full max-w-sm space-y-3">
+          <Label htmlFor="editable-project-name">Project name</Label>
+          <Editable value={projectName} onValueChange={setProjectName} name="projectName">
+            <EditableArea>
+              <EditableInput id="editable-project-name" aria-label="Project name" />
+              <EditablePreview aria-label={`Edit project name: ${projectName || "Untitled"}`} />
+            </EditableArea>
+            <EditableControl>
+              <EditableEditTrigger><Pencil aria-hidden="true" /></EditableEditTrigger>
+              <EditableSubmitTrigger><Check aria-hidden="true" /></EditableSubmitTrigger>
+              <EditableCancelTrigger><X aria-hidden="true" /></EditableCancelTrigger>
+            </EditableControl>
+          </Editable>
+          <p className="text-xs text-muted-foreground">Click the name to edit. Enter saves; Escape cancels.</p>
+          <p className="text-xs text-muted-foreground" aria-live="polite">Saved value: {projectName || "Untitled"}</p>
+        </div>
+      )
+
+    case "tags-input":
+      return (
+        <div className="w-full max-w-sm space-y-3">
+          <Label htmlFor="project-tags">Project tags</Label>
+          <TagsInput value={projectTags} onValueChange={setProjectTags} inputId="project-tags" name="tags">
+            <TagsInputContext>
+              {({ value }) => value.map((tag) => <TagsInputItem key={tag} value={tag}>{tag}</TagsInputItem>)}
+            </TagsInputContext>
+          </TagsInput>
+          <p className="text-xs text-muted-foreground">Press Enter or comma to add a tag. Paste a list to add several at once.</p>
+          <p className="text-xs text-muted-foreground" aria-live="polite">{projectTags.length} tags: {projectTags.join(", ") || "No tags added"}</p>
         </div>
       )
 
