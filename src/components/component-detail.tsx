@@ -45,8 +45,8 @@ import {
   useSidebar,
 } from "@viora-studio/ui-react"
 import { Calendar } from "@viora-studio/ui-react"
-import { DateTimePicker } from "@/components/ui/date-time-picker"
-import { PhoneInput } from "@/components/ui/phone-input"
+import { DateTimePicker } from "@viora-studio/ui-react"
+import { PhoneInput } from "@viora-studio/ui-react"
 import {
   Editable,
   EditableArea,
@@ -56,7 +56,7 @@ import {
   EditableInput,
   EditablePreview,
   EditableSubmitTrigger,
-} from "@/components/ui/editable"
+} from "@viora-studio/ui-react"
 import { TagsInput, TagsInputContext, TagsInputItem } from "@/components/ui/tags-input"
 import {
   Card,
