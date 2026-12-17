@@ -57,7 +57,7 @@ import {
   EditablePreview,
   EditableSubmitTrigger,
 } from "@viora-studio/ui-react"
-import { TagsInput, TagsInputContext, TagsInputItem } from "@/components/ui/tags-input"
+import { TagsInput, TagsInputContext, TagsInputItem } from "@viora-studio/ui-react"
 import {
   Card,
   CardContent,
