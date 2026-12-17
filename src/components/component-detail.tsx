@@ -610,17 +610,28 @@ function ComponentPreview({
 
     case "avatar":
       return (
-        <div className="flex items-center gap-3">
-          <Avatar className="size-12">
-            <AvatarImage
-              src="https://avatars.githubusercontent.com/u/119365213"
-              alt="Rodrigo Ferreira"
-            />
-            <AvatarFallback>RF</AvatarFallback>
-          </Avatar>
-          <div>
-            <p className="text-sm font-medium">Rodrigo Ferreira</p>
-            <p className="text-xs text-muted-foreground">Software Developer</p>
+        <div className="flex flex-wrap items-center gap-6">
+          <div className="flex items-center gap-3">
+            <Avatar className="size-12">
+              <AvatarImage
+                src="https://avatars.githubusercontent.com/u/119365213"
+                alt="Rodrigo Ferreira"
+              />
+              <AvatarFallback>RF</AvatarFallback>
+            </Avatar>
+            <div>
+              <p className="text-sm font-medium">Rodrigo Ferreira</p>
+              <p className="text-xs text-muted-foreground">Software Developer</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <Avatar className="size-12">
+              <AvatarFallback>RF</AvatarFallback>
+            </Avatar>
+            <div>
+              <p className="text-sm font-medium">Rodrigo Ferreira</p>
+              <p className="text-xs text-muted-foreground">Fallback</p>
+            </div>
           </div>
         </div>
       )
