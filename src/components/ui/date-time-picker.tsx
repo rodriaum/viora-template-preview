@@ -84,11 +84,11 @@ function DateTimePicker({
   return (
     <div
       className={cn(
-        "flex w-fit max-w-full flex-col overflow-hidden rounded-3xl border bg-popover text-popover-foreground shadow-sm sm:flex-row",
+        "flex w-max flex-col overflow-hidden rounded-3xl border bg-popover text-popover-foreground shadow-sm sm:flex-row",
         className
       )}
     >
-      <div className="min-w-0 flex-1">
+      <div className="shrink-0">
         <Calendar
           mode="single"
           selected={selectedDate}
@@ -99,7 +99,7 @@ function DateTimePicker({
         />
       </div>
 
-      <div className="grid w-full grid-cols-2 border-t sm:w-36 sm:border-l sm:border-t-0">
+      <div className="grid w-full grid-cols-2 border-t sm:w-36 sm:shrink-0 sm:border-l sm:border-t-0">
         <div className="min-w-0">
           <div className="flex h-[280px] min-h-0 flex-col">
             <span className="shrink-0 px-1 py-2 text-center text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
