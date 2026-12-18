@@ -1,6 +1,17 @@
 import * as React from "react"
 
 import {
+  ActionBar,
+  ActionBarBody,
+  ActionBarClose,
+  ActionBarContent,
+  ActionBarSeparator,
+  ActionBarTrigger,
+  ActionBarValue,
+  useIsMobile,
+} from "@viora-studio/ui-react"
+
+import {
   Accordion,
   AccordionContent,
   AccordionItem,
@@ -347,10 +358,12 @@ import {
   TraceTitle,
 } from "@viora-studio/ui-react"
 import {
+  Archive,
   Check,
   ChevronDown,
   ChevronRight,
   Copy,
+  Download,
   FileText,
   Plus,
   Pencil,
@@ -397,6 +410,8 @@ const categoryDescriptions: Record<string, string> = {
 }
 
 const componentDescriptions: Record<string, string> = {
+  "action-bar":
+    "Show contextual actions for selected items in a floating toolbar.",
   "aspect-ratio":
     "Reserve a predictable space for media such as images and video. Aspect ratio containers prevent content from jumping while assets load.",
   calendar:
@@ -486,6 +501,7 @@ function ComponentPreview({
   const [progress, setProgress] = React.useState(64)
   const [dialogOpen, setDialogOpen] = React.useState(false)
   const [drawerOpen, setDrawerOpen] = React.useState(false)
+  const isMobile = useIsMobile()
   const [sheetOpen, setSheetOpen] = React.useState(false)
   const [selectedPage, setSelectedPage] = React.useState(2)
   const [selectedView, setSelectedView] = React.useState<string[]>(["grid"])
@@ -520,6 +536,42 @@ function ComponentPreview({
   }
 
   switch (id) {
+    case "action-bar":
+      return (
+        <ActionBar>
+          <ActionBarTrigger render={<Button variant="outline" />}>
+            Open
+          </ActionBarTrigger>
+          <ActionBarContent aria-label="Bulk actions">
+            <ActionBarValue count={3} />
+            <ActionBarSeparator />
+            <ActionBarBody>
+              <Button variant="ghost">
+                <Pencil />
+                <span className="max-sm:sr-only">Edit</span>
+              </Button>
+              <Button variant="ghost">
+                <Download />
+                <span className="max-sm:sr-only">Export</span>
+              </Button>
+              <Button variant="ghost">
+                <Archive />
+                <span className="max-sm:sr-only">Archive</span>
+              </Button>
+              <ActionBarSeparator />
+              <Button variant="secondary-destructive">
+                <Trash2 />
+                <span className="max-sm:sr-only">Delete</span>
+              </Button>
+            </ActionBarBody>
+            <ActionBarSeparator />
+            <ActionBarClose render={<Button variant="ghost" size="icon" />}>
+              <X aria-hidden="true" />
+            </ActionBarClose>
+          </ActionBarContent>
+        </ActionBar>
+      )
+
     case "accordion":
       return (
         <Accordion defaultValue={["details"]} className="w-full max-w-lg">
@@ -1119,7 +1171,12 @@ function ComponentPreview({
 
     case "drawer":
       return (
-        <Drawer open={drawerOpen} onOpenChange={setDrawerOpen}>
+        <Drawer
+          open={drawerOpen}
+          onOpenChange={setDrawerOpen}
+          showSwipeHandle={isMobile}
+          swipeDirection={isMobile ? "down" : "right"}
+        >
           <DrawerTrigger render={<Button variant="outline" />}>
             Open drawer
           </DrawerTrigger>
@@ -2041,3 +2098,4 @@ export default function ComponentDetail({
     </div>
   )
 }
+

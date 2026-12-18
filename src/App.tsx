@@ -25,6 +25,7 @@ const Playground = React.lazy(() => import("@/components/playground"))
 
 const componentDefinitions: [string, string, boolean?][] = [
   ["Accordion", "Layout"],
+  ["Action Bar", "Actions"],
   ["Alert Dialog", "Feedback"],
   ["Alert", "Feedback"],
   ["Aspect Ratio", "Layout"],
@@ -363,3 +364,4 @@ function App() {
 }
 
 export default App
+
