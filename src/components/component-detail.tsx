@@ -1,6 +1,17 @@
 import * as React from "react"
 
 import {
+  ActionBar,
+  ActionBarBody,
+  ActionBarClose,
+  ActionBarContent,
+  ActionBarSeparator,
+  ActionBarTrigger,
+  ActionBarValue,
+  useIsMobile,
+} from "@viora-studio/ui-react"
+
+import {
   Accordion,
   AccordionContent,
   AccordionItem,
@@ -397,6 +408,8 @@ const categoryDescriptions: Record<string, string> = {
 }
 
 const componentDescriptions: Record<string, string> = {
+  "action-bar":
+    "Show contextual actions for selected items in a floating toolbar.",
   "aspect-ratio":
     "Reserve a predictable space for media such as images and video. Aspect ratio containers prevent content from jumping while assets load.",
   calendar:
@@ -486,6 +499,7 @@ function ComponentPreview({
   const [progress, setProgress] = React.useState(64)
   const [dialogOpen, setDialogOpen] = React.useState(false)
   const [drawerOpen, setDrawerOpen] = React.useState(false)
+  const isMobile = useIsMobile()
   const [sheetOpen, setSheetOpen] = React.useState(false)
   const [selectedPage, setSelectedPage] = React.useState(2)
   const [selectedView, setSelectedView] = React.useState<string[]>(["grid"])
@@ -520,6 +534,27 @@ function ComponentPreview({
   }
 
   switch (id) {
+    case "action-bar":
+      return (
+        <ActionBar>
+          <ActionBarTrigger render={<Button variant="outline" />}>
+            Select items
+          </ActionBarTrigger>
+          <ActionBarContent aria-label="Selected items actions">
+            <ActionBarValue count={3} label="3 selected" />
+            <ActionBarSeparator />
+            <ActionBarBody>
+              <Button variant="ghost" size="sm">Archive</Button>
+              <Button variant="ghost" size="sm">Delete</Button>
+            </ActionBarBody>
+            <ActionBarSeparator />
+            <ActionBarClose render={<Button variant="ghost" size="icon" />}>
+              <X aria-hidden="true" />
+            </ActionBarClose>
+          </ActionBarContent>
+        </ActionBar>
+      )
+
     case "accordion":
       return (
         <Accordion defaultValue={["details"]} className="w-full max-w-lg">
@@ -1119,7 +1154,12 @@ function ComponentPreview({
 
     case "drawer":
       return (
-        <Drawer open={drawerOpen} onOpenChange={setDrawerOpen}>
+        <Drawer
+          open={drawerOpen}
+          onOpenChange={setDrawerOpen}
+          showSwipeHandle={isMobile}
+          swipeDirection={isMobile ? "down" : "right"}
+        >
           <DrawerTrigger render={<Button variant="outline" />}>
             Open drawer
           </DrawerTrigger>
@@ -2041,3 +2081,4 @@ export default function ComponentDetail({
     </div>
   )
 }
+
