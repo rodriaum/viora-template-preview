@@ -12,6 +12,7 @@ import {
   Info,
   Loader2,
   MoreHorizontal,
+  Pencil,
   X,
 } from "lucide-react"
 
@@ -42,6 +43,16 @@ import {
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
+} from "@viora-studio/ui-react"
+import {
+  Editable,
+  EditableArea,
+  EditableCancelTrigger,
+  EditableControl,
+  EditableEditTrigger,
+  EditableInput,
+  EditablePreview,
+  EditableSubmitTrigger,
 } from "@viora-studio/ui-react"
 import { Input } from "@viora-studio/ui-react"
 import { Label } from "@viora-studio/ui-react"
@@ -112,6 +123,7 @@ export default function Playground() {
   const [notificationVisible, setNotificationVisible] = React.useState(false)
   const [email, setEmail] = React.useState("alex@example.com")
   const [message, setMessage] = React.useState("A short message goes here.")
+  const [projectName, setProjectName] = React.useState("Viora design system")
 
   return (
     <section className="space-y-5">
@@ -301,6 +313,23 @@ export default function Playground() {
                     onChange={(event) => setEmail(event.target.value)}
                     placeholder="name@example.com"
                   />
+                </div>
+              </DemoCard>
+
+              <DemoCard title="Editable">
+                <div className="space-y-2">
+                  <Label htmlFor="playground-project-name">Project name</Label>
+                  <Editable value={projectName} onValueChange={setProjectName} name="projectName">
+                    <EditableArea>
+                      <EditableInput id="playground-project-name" aria-label="Project name" />
+                      <EditablePreview aria-label={`Edit project name: ${projectName || "Untitled"}`} />
+                    </EditableArea>
+                    <EditableControl>
+                      <EditableEditTrigger><Pencil aria-hidden="true" /></EditableEditTrigger>
+                      <EditableSubmitTrigger><Check aria-hidden="true" /></EditableSubmitTrigger>
+                      <EditableCancelTrigger><X aria-hidden="true" /></EditableCancelTrigger>
+                    </EditableControl>
+                  </Editable>
                 </div>
               </DemoCard>
 
