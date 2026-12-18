@@ -358,10 +358,12 @@ import {
   TraceTitle,
 } from "@viora-studio/ui-react"
 import {
+  Archive,
   Check,
   ChevronDown,
   ChevronRight,
   Copy,
+  Download,
   FileText,
   Plus,
   Pencil,
@@ -538,14 +540,29 @@ function ComponentPreview({
       return (
         <ActionBar>
           <ActionBarTrigger render={<Button variant="outline" />}>
-            Select items
+            Open
           </ActionBarTrigger>
-          <ActionBarContent aria-label="Selected items actions">
-            <ActionBarValue count={3} label="3 selected" />
+          <ActionBarContent aria-label="Bulk actions">
+            <ActionBarValue count={3} />
             <ActionBarSeparator />
             <ActionBarBody>
-              <Button variant="ghost" size="sm">Archive</Button>
-              <Button variant="ghost" size="sm">Delete</Button>
+              <Button variant="ghost">
+                <Pencil />
+                <span className="max-sm:sr-only">Edit</span>
+              </Button>
+              <Button variant="ghost">
+                <Download />
+                <span className="max-sm:sr-only">Export</span>
+              </Button>
+              <Button variant="ghost">
+                <Archive />
+                <span className="max-sm:sr-only">Archive</span>
+              </Button>
+              <ActionBarSeparator />
+              <Button variant="destructive">
+                <Trash2 />
+                <span className="max-sm:sr-only">Delete</span>
+              </Button>
             </ActionBarBody>
             <ActionBarSeparator />
             <ActionBarClose render={<Button variant="ghost" size="icon" />}>
