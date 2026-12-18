@@ -559,7 +559,7 @@ function ComponentPreview({
                 <span className="max-sm:sr-only">Archive</span>
               </Button>
               <ActionBarSeparator />
-              <Button variant="destructive">
+              <Button variant="secondary-destructive">
                 <Trash2 />
                 <span className="max-sm:sr-only">Delete</span>
               </Button>
